@@ -1,0 +1,13 @@
+{
+  "name": "c38-redux-announcements",
+  "version": "1.0.0",
+  "description": "C38 Redux Announcements backend server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
